@@ -1,0 +1,17 @@
+{
+  "name": "scut-score-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SCUT 成绩助手服务端 — 校外 Linux 云服务器定时查分 + WebVPN 按需扫码续期 + Bark 推送",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

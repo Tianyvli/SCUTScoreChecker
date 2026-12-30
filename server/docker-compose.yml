@@ -1,0 +1,17 @@
+services:
+  scut-score-server:
+    build: .
+    container_name: scut-score-server
+    restart: unless-stopped
+    init: true
+    shm_size: 256mb
+    env_file:
+      - .env
+    environment:
+      - TZ=Asia/Shanghai
+      - DATA_DIR=/app/data
+      - CHROMIUM_PATH=/usr/bin/chromium
+    ports:
+      - "${PORT:-8788}:8788"
+    volumes:
+      - ./data:/app/data

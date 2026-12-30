@@ -1,0 +1,15 @@
+[Unit]
+Description=SCUT Score Checker Server (WebVPN QR Renewal + Bark)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/scut-score-server
+EnvironmentFile=/opt/scut-score-server/.env
+ExecStart=/usr/bin/node /opt/scut-score-server/src/index.js
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
